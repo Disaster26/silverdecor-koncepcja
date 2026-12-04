@@ -163,16 +163,6 @@ footer .srodek a:hover{color:#fff}
 .lb .nas{right:8px;top:50%;transform:translateY(-50%)}
 .lb .podp{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#C9CED2;font-size:15px}
 
-.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
-.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
-.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
-.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
-.wylinka-badge b{font-weight:600}
-.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
-.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
-.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
-.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
-@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
 
 @media (max-width:1080px){
   .tor{grid-auto-columns:calc((100% - 20px) / 2)}
@@ -225,28 +215,75 @@ footer .srodek a:hover{color:#fff}
   .hero .wrap{padding-bottom:26px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+img{height:auto}
+/* podstrony */
+.strona{padding:clamp(120px,14vw,170px) 0 clamp(48px,6vw,80px);background:var(--szary)}
+.strona h1{font-size:clamp(34px,4vw,56px);font-weight:400;max-width:20ch}
+.strona .lead{margin-top:22px;max-width:40em;font-size:clamp(17px,1.3vw,19px);color:var(--mut)}
+.okruszki{font-size:14.5px;color:var(--mut);margin-bottom:22px}
+.okruszki a{text-decoration:none}.okruszki a:hover{color:var(--ink)}
+.okruszki span{margin:0 8px;color:var(--srebro)}
+.wiecej{display:inline-flex;align-items:center;gap:12px;margin-top:34px;font-weight:500;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--srebro);padding-bottom:6px}
+.wiecej:hover{border-color:var(--ink)}
+.na-ciemnym .wiecej{color:#fff;border-color:rgba(228,238,246,.5)}
+.siatka{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.siatka figure{margin:0}
+.siatka figure[hidden]{display:none}
+.siatka button.foto{display:block;width:100%;padding:0;border:0;background:#ddd;cursor:zoom-in;overflow:hidden}
+.siatka img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;transition:transform .6s}
+.siatka button.foto:hover img{transform:scale(1.03)}
+.siatka figcaption{font-size:14.5px;color:var(--mut);padding-top:10px;line-height:1.45}
+.licznik{font-size:15px;color:var(--mut);margin:-8px 0 26px}
+.kroki{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:0;counter-reset:k;border-top:1px solid #3B4045}
+.kroki li{counter-increment:k;padding:28px 26px 6px 0;margin-right:26px;border-right:1px solid #3B4045}
+.kroki li:last-child{border-right:0;margin-right:0}
+.kroki li::before{content:"0" counter(k);display:block;font-size:15px;letter-spacing:.12em;color:var(--srebro);margin-bottom:14px}
+.kroki h3{font-size:19px;margin-bottom:10px}
+.kroki p{color:#B9BFC4;font-size:16px}
+.faq{max-width:860px;border-top:1px solid var(--linia)}
+.faq details{border-bottom:1px solid var(--linia)}
+.faq summary{list-style:none;cursor:pointer;padding:24px 44px 24px 0;font-size:19px;font-weight:500;color:var(--ink);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:6px;top:50%;width:14px;height:14px;border-right:1.6px solid var(--ink);border-bottom:1.6px solid var(--ink);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq details p{padding:0 0 24px;color:var(--mut);max-width:46em}
+.wartosci{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px)}
+.wartosci div{padding-top:24px;position:relative}
+.wartosci div::before{content:"";position:absolute;left:0;top:0;width:96px;height:2px;background:var(--srebro)}
+.wartosci h3{margin-bottom:12px}
+.wartosci p{color:var(--mut)}
+.cta{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(30px,5vw,80px);align-items:end}
+.cta p{margin-top:20px;color:var(--mut);font-size:18px;max-width:34em}
+.cta .akcje{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.cta .mail{margin-top:0}
+.tekst-prawny{max-width:820px}
+.tekst-prawny h2{font-size:clamp(22px,2vw,28px);margin:44px 0 14px}
+.tekst-prawny p,.tekst-prawny li{color:var(--txt);margin-top:12px}
+.tekst-prawny ul{padding-left:22px;margin:0}
+.menu a[aria-current="page"]::after{transform:scaleX(1)}
+@media (max-width:1080px){.siatka{grid-template-columns:repeat(3,1fr)}.kroki{grid-template-columns:repeat(2,1fr)}.kroki li{border-right:0;margin-right:0;padding-right:20px}}
+@media (max-width:900px){.wartosci,.cta{grid-template-columns:1fr}}
+@media (max-width:640px){.siatka{grid-template-columns:1fr 1fr;gap:10px}.siatka figcaption{display:none}.kroki{grid-template-columns:1fr}.faq summary{font-size:17.5px}}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Silver Decor","description":"Wykończenia wnętrz pod klucz: łazienki, kuchnie, mieszkania, ściany dekoracyjne i sufity z oświetleniem liniowym.","url":"https://silverdecor.pl/","email":"poczta@silverdecor.pl","logo":"https://silverdecor.pl/img/logo-ciemne.png","image":"https://silverdecor.pl/img/hero-1600.webp","knowsAbout":["wykończenia wnętrz","remont łazienki","beton dekoracyjny","mikrocement","sufity podwieszane z oświetleniem LED"]}</script>
 </head>
 <body>
 
-<header class="top" id="top">
+<header class="top" id="top" data-staly="0">
   <div class="wrap">
-    <a class="logo" href="#start" aria-label="Silver Decor - strona główna">
+    <a class="logo" href="index.html" aria-label="Silver Decor - strona główna">
       <img class="l-b" src="img/logo-biale.png" width="600" height="131" alt="Silver Decor - profesjonalne wykończenia wnętrz">
       <img class="l-c" src="img/logo-ciemne.png" width="600" height="131" alt="Silver Decor - profesjonalne wykończenia wnętrz" loading="lazy">
     </a>
     <nav aria-label="Menu główne">
       <ul class="menu" id="menu">
-        <li><a href="#realizacje">Realizacje</a></li>
-        <li><a href="#zakres">Zakres prac</a></li>
-        <li><a href="#o-nas">O nas</a></li>
-        <li><a href="#kontakt">Kontakt</a></li>
+        <li><a href="realizacje.html">Realizacje</a></li><li><a href="zakres-prac.html">Zakres prac</a></li><li><a href="o-firmie.html">O firmie</a></li><li><a href="kontakt.html">Kontakt</a></li>
       </ul>
     </nav>
     <button class="burger" id="burger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
   </div>
 </header>
-
 <main id="start">
 <section class="hero" aria-label="Silver Decor">
   <picture>
@@ -257,8 +294,8 @@ footer .srodek a:hover{color:#fff}
     <span class="linia" aria-hidden="true"></span>
     <p class="lead">Łazienki, kuchnie i całe mieszkania pod klucz. Pracujemy z polecenia studiów projektowych, salonów łazienek i klientów, którzy wracają do nas z kolejnymi wnętrzami.</p>
     <div class="akcje">
-      <a class="btn btn-jasny" href="#realizacje">Zobacz realizacje</a>
-      <a class="btn btn-ramka" href="#kontakt">Napisz do nas</a>
+      <a class="btn btn-jasny" href="realizacje.html">Zobacz realizacje</a>
+      <a class="btn btn-ramka" href="kontakt.html">Napisz do nas</a>
     </div>
   </div>
 </section>
@@ -268,7 +305,7 @@ footer .srodek a:hover{color:#fff}
     <div class="glowa">
       <h2>Realizacje</h2>
       <span class="linia" aria-hidden="true"></span>
-      <p>Wybrane wnętrza, które wykończyliśmy. Kliknij zdjęcie, żeby obejrzeć je w całości.</p>
+      <p>Wybrane wnętrza, które wykończyliśmy. Kliknij zdjęcie, żeby obejrzeć je w całości, a pełną galerię (61 zdjęć) znajdą Państwo w zakładce Realizacje.</p>
     </div>
     <div class="filtry" role="group" aria-label="Rodzaj wnętrza">
       <button type="button" data-f="wszystko" aria-pressed="true">Wszystkie</button>
@@ -305,6 +342,7 @@ footer .srodek a:hover{color:#fff}
         </span>
       </div>
     </div>
+    <a class="wiecej" href="realizacje.html">Wszystkie realizacje <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
   </div>
 </section>
 
@@ -327,6 +365,7 @@ footer .srodek a:hover{color:#fff}
         <li><h3>Zakres i budżet</h3><p>Już na początku pomagamy zaplanować prace i koszty, żeby w trakcie remontu nie musieli się Państwo tym martwić.</p></li>
         <li><h3>Materiały i wyposażenie</h3><p>Kompletujemy materiały i wymarzone wyposażenie. Korzystają Państwo z rabatów, które wypracowaliśmy u sprawdzonych dostawców.</p></li>
       </ul>
+      <a class="wiecej" href="zakres-prac.html">Cały zakres i sposób pracy <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
     </div>
   </div>
 </section>
@@ -358,6 +397,7 @@ footer .srodek a:hover{color:#fff}
       <p>Silver Decor to firma wykończeniowa, która od blisko dwudziestu lat dba o każdy detal pomieszczenia.</p>
       <p>Oferujemy szeroki zakres prac remontowych i wykończeniowych. Zanim zaczniemy, wspólnie ustalamy, co dokładnie robimy, z jakich materiałów i w jakim budżecie. W trakcie prac nie ma niespodzianek, a Państwo nie muszą pilnować każdego etapu.</p>
       <p>Wrażenia z przebywania w starannie wykończonym wnętrzu zostają na długo. Na tym budujemy naszą renomę.</p>
+      <a class="wiecej" href="o-firmie.html">Więcej o firmie <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
     </div>
     <figure>
       <img src="img/detal-640.webp" srcset="img/detal-640.webp 640w, img/detal-1200.webp 1200w" sizes="(max-width:900px) 100vw, 45vw" width="640" height="853" alt="Kabina prysznicowa z deszczownicą i oświetleniem liniowym w suficie" loading="lazy">
@@ -366,40 +406,28 @@ footer .srodek a:hover{color:#fff}
   </div>
 </section>
 
-<section class="szary" id="kontakt">
-  <div class="wrap kontakt">
-    <div class="dane">
+<section class="szary">
+  <div class="wrap cta">
+    <div>
       <h2>Porozmawiajmy o Państwa wnętrzu</h2>
       <span class="linia" aria-hidden="true"></span>
-      <p>Prosimy o kilka słów o inwestycji: gdzie, jaki zakres i kiedy. Skontaktujemy się dziś lub jutro.</p>
+      <p>Prosimy o kilka słów o inwestycji: gdzie, jaki zakres i kiedy. Odpowiadamy dziś lub jutro.</p>
+    </div>
+    <div class="akcje">
+      <a class="btn btn-ciemny" href="kontakt.html">Formularz kontaktowy</a>
       <a class="mail" href="mailto:poczta@silverdecor.pl">poczta@silverdecor.pl</a>
     </div>
-    <form id="formularz" novalidate>
-      <div class="pole"><label for="f-imie">Imię i nazwisko</label><input id="f-imie" name="imie" autocomplete="name" required></div>
-      <div class="pole"><label for="f-mail">E-mail</label><input id="f-mail" name="email" type="email" autocomplete="email" required></div>
-      <div class="pole"><label for="f-gdzie">Lokalizacja inwestycji</label><input id="f-gdzie" name="lokalizacja" placeholder="np. mieszkanie, miasto"></div>
-      <div class="pole"><label for="f-zakres">Zakres</label><select id="f-zakres" name="zakres"><option>Całe mieszkanie lub dom</option><option>Łazienka</option><option>Kuchnia</option><option>Ściany dekoracyjne</option><option>Inny zakres</option></select></div>
-      <div class="pole"><label for="f-termin">Planowany termin</label><input id="f-termin" name="termin" placeholder="np. wiosna 2027"></div>
-      <div class="pole"><label for="f-skad">Skąd Państwo o nas wiedzą</label><select id="f-skad" name="skad"><option>Polecenie znajomych</option><option>Studio projektowe</option><option>Salon łazienek lub wyposażenia</option><option>Inne</option></select></div>
-      <div class="pole cala"><label for="f-opis">Opis</label><textarea id="f-opis" name="opis" placeholder="Metraż, stan lokalu, czy jest projekt wnętrza"></textarea></div>
-      <label class="zgoda"><input type="checkbox" required> Wyrażam zgodę na przetwarzanie moich danych w celu odpowiedzi na zapytanie.</label>
-      <button class="btn btn-ciemny" type="submit">Wyślij zapytanie</button>
-      <p class="komunikat" id="komunikat" role="status">To podgląd strony: formularz zacznie wysyłać wiadomości na poczta@silverdecor.pl po wdrożeniu.</p>
-    </form>
   </div>
 </section>
 </main>
-
 <footer>
   <div class="wrap">
-    <a class="logo" href="#start" aria-label="Silver Decor"><img src="img/logo-biale.png" width="600" height="131" alt="Silver Decor" loading="lazy"></a>
+    <a class="logo" href="index.html" aria-label="Silver Decor"><img src="img/logo-biale.png" width="600" height="131" alt="Silver Decor" loading="lazy"></a>
     <div class="srodek">
-      <span>&copy; 2026 Silver Decor</span>
-      <a href="mailto:poczta@silverdecor.pl">poczta@silverdecor.pl</a>
-      <a href="#realizacje">Realizacje</a>
-      <a href="#kontakt">Kontakt</a>
+      <a href="realizacje.html">Realizacje</a><a href="zakres-prac.html">Zakres prac</a><a href="o-firmie.html">O firmie</a><a href="kontakt.html">Kontakt</a>
+      <a href="polityka-prywatnosci.html">Polityka prywatności</a>
     </div>
-    <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=silverdecor.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+    <div class="srodek"><span>&copy; 2026 Silver Decor</span><a href="mailto:poczta@silverdecor.pl">poczta@silverdecor.pl</a></div>
   </div>
 </footer>
 

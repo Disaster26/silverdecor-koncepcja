@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>O firmie - blisko 20 lat wykończeń wnętrz z polecenia | Silver Decor</title>
+<meta name="description" content="Silver Decor to firma wykończeniowa, która od blisko dwudziestu lat dba o każdy detal pomieszczenia. Pracujemy z polecenia studiów projektowych, salonów łazienek i klientów prywatnych.">
+<meta name="theme-color" content="#1D2023">
+<link rel="preload" href="fonts/jost-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231D2023'/%3E%3Crect x='10' y='40' width='44' height='3' fill='%23DDE3E8'/%3E%3Ctext x='32' y='34' font-family='Arial' font-size='26' fill='%23fff' text-anchor='middle'%3ESD%3C/text%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Jost;font-weight:300 700;font-display:swap;src:url(fonts/jost-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0-00FF,U+2013-2026,U+20AC}
+@font-face{font-family:Jost;font-weight:300 700;font-display:swap;src:url(fonts/jost-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--ink:#1D2023;--grafit:#2B2F33;--logo:#676767;--txt:#2A2E32;--mut:#5E6469;--szary:#EFF1F2;--linia:#D9DDE0;--srebro:#AEB5BB;--swiatlo:#E4EEF6;--w:1240px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;font:400 17px/1.65 Jost,"Century Gothic","Helvetica Neue",Arial,sans-serif;color:var(--txt);background:#fff;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-weight:500;line-height:1.12;color:var(--ink);margin:0;letter-spacing:-.005em}
+h2{font-size:clamp(30px,3.4vw,48px)}
+h3{font-size:21px;font-weight:500}
+p{margin:0}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 24px}
+/* motyw: linia światła - jak listwa LED schowana w suficie */
+.linia{display:block;height:2px;width:min(220px,40%);background:linear-gradient(90deg,var(--srebro),rgba(174,181,187,0));margin:22px 0 0}
+.na-ciemnym .linia,.hero .linia{background:linear-gradient(90deg,var(--swiatlo),rgba(228,238,246,0))}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;font:500 17px/1 Jost,Arial,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s;white-space:nowrap}
+.btn-jasny{background:#fff;color:var(--ink)}
+.btn-jasny:hover{background:var(--swiatlo)}
+.btn-ramka{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ramka:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn-ciemny{background:var(--ink);color:#fff}
+.btn-ciemny:hover{background:#3A3F44}
+
+/* nagłówek */
+.top{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .25s,box-shadow .25s}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:block;width:176px}
+.logo img{width:100%;height:auto}
+.logo .l-c{display:none}
+.top.pas{background:#fff;box-shadow:0 1px 0 var(--linia)}
+.top.pas .l-b{display:none}.top.pas .l-c{display:block}
+.menu{display:flex;gap:34px;list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none;color:#fff;font-size:16px;letter-spacing:.01em;padding:8px 0;position:relative}
+.menu a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.menu a:hover::after{transform:scaleX(1)}
+.top.pas .menu a{color:var(--ink)}
+.burger{display:none;width:46px;height:46px;border:0;background:transparent;color:#fff;cursor:pointer;padding:0}
+.top.pas .burger{color:var(--ink)}
+.burger span{display:block;width:26px;height:2px;background:currentColor;margin:6px auto;transition:transform .25s,opacity .25s}
+
+/* pierwszy ekran */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#3a3d40}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%}
+.hero picture img{object-fit:cover;object-position:62% 40%}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(18,20,22,.72) 0%,rgba(18,20,22,.45) 42%,rgba(18,20,22,.05) 75%),linear-gradient(0deg,rgba(18,20,22,.55) 0%,rgba(18,20,22,0) 45%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-top:120px;padding-bottom:clamp(56px,9vh,110px)}
+.hero h1{color:#fff;font-weight:400;font-size:clamp(36px,4.6vw,68px);max-width:17ch;line-height:1.06}
+.hero .lead{font-size:clamp(17px,1.35vw,20px);max-width:36em;margin-top:22px;color:#E9ECEE}
+.hero .akcje{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+
+/* sekcje */
+section{padding:clamp(72px,9vw,128px) 0}
+.szary{background:var(--szary)}
+.na-ciemnym{background:var(--ink);color:#C9CED2}
+.na-ciemnym h2,.na-ciemnym h3{color:#fff}
+.glowa{max-width:720px;margin-bottom:clamp(36px,4vw,56px)}
+.glowa p{margin-top:20px;color:var(--mut);font-size:18px}
+.na-ciemnym .glowa p{color:#B9BFC4}
+
+/* o nas */
+.onas{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(36px,6vw,96px);align-items:center}
+.onas .tekst p{margin-top:18px;color:var(--txt)}
+.onas .tekst p:first-of-type{margin-top:26px;font-size:20px;color:var(--ink)}
+.onas figure{margin:0;position:relative}
+.onas figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.onas figcaption{margin-top:16px;font-size:15px;color:var(--mut);padding-top:14px;position:relative}
+.onas figcaption::before{content:"";position:absolute;left:0;top:0;width:96px;height:2px;background:var(--srebro)}
+
+/* zakres */
+.zakres{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,6vw,96px);align-items:start}
+.zakres .zdj{position:sticky;top:100px}
+.zakres .zdj img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.lista{list-style:none;margin:0;padding:0;border-top:1px solid var(--linia)}
+.lista li{display:grid;grid-template-columns:minmax(0,15em) 1fr;gap:10px 32px;padding:26px 0;border-bottom:1px solid var(--linia);position:relative}
+.lista li::before{content:"";position:absolute;left:0;top:-1px;height:2px;width:0;background:var(--ink);transition:width .4s}
+.lista li:hover::before{width:96px}
+.lista h3{font-size:20px}
+.lista p{color:var(--mut)}
+
+/* realizacje */
+.filtry{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.filtry button{font:500 16px/1 Jost,Arial,sans-serif;padding:13px 20px;border:1px solid var(--linia);background:#fff;color:var(--ink);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.filtry button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.filtry button:hover{border-color:var(--ink)}
+.tor-oprawa{position:relative}
+.tor{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 40px) / 3);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px;cursor:grab}
+.tor::-webkit-scrollbar{display:none}
+.tor.ciag{cursor:grabbing;scroll-snap-type:none}
+.tor figure{margin:0;scroll-snap-align:start;position:relative}
+.tor figure[hidden]{display:none}
+.tor button.foto{display:block;width:100%;padding:0;border:0;background:#ddd;cursor:zoom-in;overflow:hidden}
+.tor img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s}
+.tor button.foto:hover img{transform:scale(1.03)}
+.tor figcaption{font-size:15px;color:var(--mut);padding-top:12px;border-top:2px solid transparent}
+.tor figure:hover figcaption{color:var(--ink)}
+.strz{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-top:26px}
+.strz .licz{font-size:15px;color:var(--mut)}
+.strz .pp{display:flex;gap:10px}
+.strz button{width:52px;height:52px;border:1px solid var(--linia);background:#fff;cursor:pointer;display:grid;place-items:center;color:var(--ink);transition:border-color .2s,background .2s}
+.strz button:hover{border-color:var(--ink)}
+.strz svg{width:22px;height:22px}
+.postep{flex:1;height:2px;background:var(--linia);margin:0 24px;position:relative;max-width:420px}
+.postep i{position:absolute;left:0;top:0;bottom:0;background:var(--ink);width:20%;transition:left .2s,width .2s}
+
+/* polecenia */
+.polec{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid #3B4045}
+.polec div{padding:30px 32px 6px 0;border-right:1px solid #3B4045;margin-right:32px}
+.polec div:last-child{border-right:0;margin-right:0}
+.polec h3{margin-bottom:12px}
+.polec p{color:#B9BFC4}
+.cytat{margin-top:clamp(48px,6vw,80px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px);align-items:center}
+.cytat img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.cytat p{font-size:clamp(22px,2vw,28px);line-height:1.4;color:#fff;font-weight:300}
+
+/* kontakt */
+.kontakt{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(36px,6vw,96px);align-items:start}
+.kontakt .dane p{margin-top:18px;color:var(--mut)}
+.mail{display:inline-block;margin-top:30px;font-size:clamp(22px,2.2vw,30px);color:var(--ink);text-decoration:none;border-bottom:2px solid var(--srebro);padding-bottom:4px}
+.mail:hover{border-color:var(--ink)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px;background:#fff;padding:clamp(24px,3vw,40px);border-top:2px solid var(--ink)}
+.pole{display:flex;flex-direction:column;gap:7px}
+.pole.cala{grid-column:1/-1}
+label{font-size:15px;color:var(--ink);font-weight:500}
+input,select,textarea{font:400 17px/1.4 Jost,Arial,sans-serif;color:var(--ink);border:1px solid #C9CED2;background:#fff;padding:13px 14px;border-radius:0;width:100%;min-height:50px;transition:border-color .2s,box-shadow .2s}
+textarea{min-height:130px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--ink);box-shadow:0 2px 0 var(--ink)}
+.zgoda{grid-column:1/-1;display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--mut);line-height:1.5}
+.zgoda input{width:20px;min-height:20px;height:20px;margin-top:2px;flex:none}
+form .btn{justify-self:start}
+.komunikat{grid-column:1/-1;font-size:15px;color:var(--ink);background:var(--szary);padding:14px 16px;display:none}
+.komunikat.jest{display:block}
+
+/* stopka */
+footer{background:#16181A;color:#A9AFB4;padding:46px 0 34px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:20px 40px;align-items:center}
+footer .logo{width:150px}
+footer a{text-decoration:none}
+footer .srodek{display:flex;flex-wrap:wrap;gap:8px 28px}
+footer .srodek a:hover{color:#fff}
+
+/* podgląd zdjęć */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(14,16,18,.94);display:none;align-items:center;justify-content:center;padding:60px 70px}
+.lb.otw{display:flex}
+.lb img{max-width:100%;max-height:100%;object-fit:contain}
+.lb button{position:absolute;background:transparent;border:0;color:#fff;cursor:pointer;width:56px;height:56px;display:grid;place-items:center}
+.lb svg{width:28px;height:28px}
+.lb .zam{top:10px;right:10px}
+.lb .pop{left:8px;top:50%;transform:translateY(-50%)}
+.lb .nas{right:8px;top:50%;transform:translateY(-50%)}
+.lb .podp{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#C9CED2;font-size:15px}
+
+
+@media (max-width:1080px){
+  .tor{grid-auto-columns:calc((100% - 20px) / 2)}
+}
+@media (max-width:900px){
+  .menu{position:fixed;inset:76px 0 auto 0;background:#fff;flex-direction:column;gap:0;padding:8px 24px 24px;box-shadow:0 12px 24px rgba(0,0,0,.08);transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s}
+  .menu a{color:var(--ink);display:block;padding:16px 0;border-bottom:1px solid var(--linia);font-size:18px}
+  .menu a::after{display:none}
+  .top.otw .menu{opacity:1;transform:none;visibility:visible}
+  .top.otw{background:#fff}
+  .top.otw .l-b{display:none}.top.otw .l-c{display:block}
+  .top.otw .burger{color:var(--ink)}
+  .top.otw .burger span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+  .top.otw .burger span:nth-child(2){opacity:0}
+  .top.otw .burger span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+  .burger{display:block}
+  .onas,.zakres,.kontakt,.cytat{grid-template-columns:1fr}
+  .zakres .zdj{position:static;order:2}
+  .zakres .zdj img{aspect-ratio:4/3}
+  .onas figure img{aspect-ratio:4/3}
+  .polec{grid-template-columns:1fr}
+  .polec div{border-right:0;margin-right:0;border-bottom:1px solid #3B4045;padding:24px 0}
+  .polec div:last-child{border-bottom:0}
+  footer .wrap{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  body{font-size:16.5px}
+  .wrap{padding:0 20px}
+  .top .wrap{height:64px}
+  .logo{width:150px}
+  .menu{inset:64px 0 auto 0}
+  .hero{min-height:100svh;align-items:flex-end}
+  .hero picture img{object-position:70% 40%}
+  .hero::before{background:linear-gradient(0deg,rgba(18,20,22,.86) 0%,rgba(18,20,22,.55) 48%,rgba(18,20,22,.15) 80%)}
+  .hero .wrap{padding-top:90px;padding-bottom:36px}
+  .hero h1{font-size:clamp(31px,8.6vw,38px)}
+  .hero .lead{margin-top:16px;font-size:16.5px}
+  .hero .akcje{margin-top:24px;gap:10px}
+  .hero .akcje .btn{flex:1 1 auto;min-height:50px;padding:0 18px}
+  .tor{grid-auto-columns:84%;gap:14px}
+  .strz .postep{display:none}
+  .lista li{grid-template-columns:1fr;padding:22px 0}
+  form{grid-template-columns:1fr;padding:22px 18px}
+  .lb{padding:56px 10px}
+  .lb .pop,.lb .nas{top:auto;bottom:4px;transform:none}
+}
+@media (max-height:700px) and (max-width:640px){
+  .hero h1{font-size:30px}
+  .hero .lead{font-size:16px;margin-top:12px}
+  .hero .wrap{padding-bottom:26px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+img{height:auto}
+/* podstrony */
+.strona{padding:clamp(120px,14vw,170px) 0 clamp(48px,6vw,80px);background:var(--szary)}
+.strona h1{font-size:clamp(34px,4vw,56px);font-weight:400;max-width:20ch}
+.strona .lead{margin-top:22px;max-width:40em;font-size:clamp(17px,1.3vw,19px);color:var(--mut)}
+.okruszki{font-size:14.5px;color:var(--mut);margin-bottom:22px}
+.okruszki a{text-decoration:none}.okruszki a:hover{color:var(--ink)}
+.okruszki span{margin:0 8px;color:var(--srebro)}
+.wiecej{display:inline-flex;align-items:center;gap:12px;margin-top:34px;font-weight:500;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--srebro);padding-bottom:6px}
+.wiecej:hover{border-color:var(--ink)}
+.na-ciemnym .wiecej{color:#fff;border-color:rgba(228,238,246,.5)}
+.siatka{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.siatka figure{margin:0}
+.siatka figure[hidden]{display:none}
+.siatka button.foto{display:block;width:100%;padding:0;border:0;background:#ddd;cursor:zoom-in;overflow:hidden}
+.siatka img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;transition:transform .6s}
+.siatka button.foto:hover img{transform:scale(1.03)}
+.siatka figcaption{font-size:14.5px;color:var(--mut);padding-top:10px;line-height:1.45}
+.licznik{font-size:15px;color:var(--mut);margin:-8px 0 26px}
+.kroki{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:0;counter-reset:k;border-top:1px solid #3B4045}
+.kroki li{counter-increment:k;padding:28px 26px 6px 0;margin-right:26px;border-right:1px solid #3B4045}
+.kroki li:last-child{border-right:0;margin-right:0}
+.kroki li::before{content:"0" counter(k);display:block;font-size:15px;letter-spacing:.12em;color:var(--srebro);margin-bottom:14px}
+.kroki h3{font-size:19px;margin-bottom:10px}
+.kroki p{color:#B9BFC4;font-size:16px}
+.faq{max-width:860px;border-top:1px solid var(--linia)}
+.faq details{border-bottom:1px solid var(--linia)}
+.faq summary{list-style:none;cursor:pointer;padding:24px 44px 24px 0;font-size:19px;font-weight:500;color:var(--ink);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:6px;top:50%;width:14px;height:14px;border-right:1.6px solid var(--ink);border-bottom:1.6px solid var(--ink);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq details p{padding:0 0 24px;color:var(--mut);max-width:46em}
+.wartosci{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px)}
+.wartosci div{padding-top:24px;position:relative}
+.wartosci div::before{content:"";position:absolute;left:0;top:0;width:96px;height:2px;background:var(--srebro)}
+.wartosci h3{margin-bottom:12px}
+.wartosci p{color:var(--mut)}
+.cta{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(30px,5vw,80px);align-items:end}
+.cta p{margin-top:20px;color:var(--mut);font-size:18px;max-width:34em}
+.cta .akcje{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.cta .mail{margin-top:0}
+.tekst-prawny{max-width:820px}
+.tekst-prawny h2{font-size:clamp(22px,2vw,28px);margin:44px 0 14px}
+.tekst-prawny p,.tekst-prawny li{color:var(--txt);margin-top:12px}
+.tekst-prawny ul{padding-left:22px;margin:0}
+.menu a[aria-current="page"]::after{transform:scaleX(1)}
+@media (max-width:1080px){.siatka{grid-template-columns:repeat(3,1fr)}.kroki{grid-template-columns:repeat(2,1fr)}.kroki li{border-right:0;margin-right:0;padding-right:20px}}
+@media (max-width:900px){.wartosci,.cta{grid-template-columns:1fr}}
+@media (max-width:640px){.siatka{grid-template-columns:1fr 1fr;gap:10px}.siatka figcaption{display:none}.kroki{grid-template-columns:1fr}.faq summary{font-size:17.5px}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Strona główna","item":"https://silverdecor.pl/"},{"@type":"ListItem","position":2,"name":"O firmie","item":"https://silverdecor.pl/o-firmie"}]}</script>
+</head>
+<body>
+
+<header class="top pas" id="top" data-staly="1">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Silver Decor - strona główna">
+      <img class="l-b" src="img/logo-biale.png" width="600" height="131" alt="Silver Decor - profesjonalne wykończenia wnętrz">
+      <img class="l-c" src="img/logo-ciemne.png" width="600" height="131" alt="Silver Decor - profesjonalne wykończenia wnętrz">
+    </a>
+    <nav aria-label="Menu główne">
+      <ul class="menu" id="menu">
+        <li><a href="realizacje.html">Realizacje</a></li><li><a href="zakres-prac.html">Zakres prac</a></li><li><a href="o-firmie.html" aria-current="page">O firmie</a></li><li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main><section class="strona">
+  <div class="wrap">
+    <p class="okruszki"><a href="index.html">Strona główna</a><span>/</span>O firmie</p>
+    <h1>Pasja, doświadczenie i&nbsp;upór w&nbsp;szczegółach</h1>
+    <span class="linia" aria-hidden="true"></span>
+    <p class="lead">Silver Decor to firma wykończeniowa, która od blisko dwudziestu lat dba o każdy detal pomieszczenia.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap onas">
+    <div class="tekst">
+      <h2>Wnętrze bez niedopatrzeń</h2>
+      <span class="linia" aria-hidden="true"></span>
+      <p>Chcemy, żeby czas spędzony we wnętrzu, które wykończyliśmy, w pracy czy na odpoczynku po niej, nie był zakłócony żadnym niedopatrzeniem.</p>
+      <p>Oferujemy szeroki zakres prac remontowych i wykończeniowych. Zanim zaczniemy, wspólnie ustalamy, co dokładnie robimy, z jakich materiałów i w jakim budżecie. W trakcie prac nie ma niespodzianek, a Państwo nie muszą pilnować każdego etapu.</p>
+      <p>Kompletujemy dobre materiały i wymarzone wyposażenie w atrakcyjnych cenach. Przez lata wypracowaliśmy rabaty u sprawdzonych dostawców, z których korzystają nasi klienci, oszczędzając nie tylko czas.</p>
+      <p>Wrażenia z przebywania w starannie wykończonym wnętrzu zostają na długo. Na tym budujemy naszą renomę.</p>
+    </div>
+    <figure>
+      <img src="img/detal-640.webp" srcset="img/detal-640.webp 640w, img/detal-1200.webp 1200w" sizes="(max-width:900px) 100vw, 45vw" width="640" height="853" alt="Kabina prysznicowa z deszczownicą i oświetleniem liniowym w suficie">
+      <figcaption>Detal, którego nie widać, dopóki jest zrobiony dobrze: światło schowane w suficie.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="szary">
+  <div class="wrap">
+    <div class="glowa">
+      <h2>Na czym nam zależy</h2>
+      <span class="linia" aria-hidden="true"></span>
+    </div>
+    <div class="wartosci">
+      <div><h3>Detal</h3><p>Linie fug, wysokości, światło i wykończenie krawędzi. To szczegóły, po których widać, że wnętrze zostało zrobione starannie.</p></div>
+      <div><h3>Plan przed remontem</h3><p>Zakres i budżet ustalamy na początku, dlatego w trakcie prac nie trzeba podejmować nerwowych decyzji.</p></div>
+      <div><h3>Sprawdzone materiały</h3><p>Pracujemy na materiałach, które znamy, od dostawców, z którymi współpracujemy od lat.</p></div>
+    </div>
+  </div>
+</section>
+<section class="na-ciemnym" >
+  <div class="wrap">
+    <div class="glowa">
+      <h2>Trafiają do nas z polecenia</h2>
+      <span class="linia" aria-hidden="true"></span>
+      <p>Od lat pracujemy przede wszystkim z rekomendacji. Kontakt do nas klienci dostają zwykle od projektanta, z salonu albo od znajomych, u których już byliśmy.</p>
+    </div>
+    <div class="polec">
+      <div><h3>Studia projektowe</h3><p>Realizujemy projekty architektów wnętrz z dbałością o rysunek: linie fug, wysokości, światło i detale wykończenia.</p></div>
+      <div><h3>Salony łazienek i wyposażenia</h3><p>Montujemy wybrane w salonie płytki, ceramikę i armaturę tak, jak wyglądały na ekspozycji.</p></div>
+      <div><h3>Inwestorzy i klienci prywatni</h3><p>Wykańczamy mieszkania do zamieszkania i na wynajem. Część klientów wraca do nas z kolejnymi lokalami.</p></div>
+    </div>
+    <div class="cytat">
+      <img src="img/wn-1-1200.webp" srcset="img/wn-1-560.webp 560w, img/wn-1-1200.webp 1200w" sizes="(max-width:900px) 100vw, 50vw" width="1200" height="900" alt="Korytarz z dekoracyjną ścianą, szafami w wysokim połysku i oświetleniem liniowym" loading="lazy">
+      <p>Chcemy, żeby czas spędzony we wnętrzu, które wykończyliśmy, nie był zakłócony żadnym niedopatrzeniem.</p>
+    </div>
+  </div>
+</section>
+
+<section class="szary">
+  <div class="wrap cta">
+    <div>
+      <h2>Porozmawiajmy o Państwa wnętrzu</h2>
+      <span class="linia" aria-hidden="true"></span>
+      <p>Prosimy o kilka słów o inwestycji: gdzie, jaki zakres i kiedy. Odpowiadamy dziś lub jutro.</p>
+    </div>
+    <div class="akcje">
+      <a class="btn btn-ciemny" href="kontakt.html">Formularz kontaktowy</a>
+      <a class="mail" href="mailto:poczta@silverdecor.pl">poczta@silverdecor.pl</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Silver Decor"><img src="img/logo-biale.png" width="600" height="131" alt="Silver Decor" loading="lazy"></a>
+    <div class="srodek">
+      <a href="realizacje.html">Realizacje</a><a href="zakres-prac.html">Zakres prac</a><a href="o-firmie.html">O firmie</a><a href="kontakt.html">Kontakt</a>
+      <a href="polityka-prywatnosci.html">Polityka prywatności</a>
+    </div>
+    <div class="srodek"><span>&copy; 2026 Silver Decor</span><a href="mailto:poczta@silverdecor.pl">poczta@silverdecor.pl</a></div>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
